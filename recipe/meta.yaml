@@ -3,7 +3,7 @@
 
 package:
   name: r-osmclass
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 258827eefc9444a7dadaefa7b647a09b65b8100da0373685cb9098681f2c98f3
 
 build:
-  number: 0
+  number: 1
   noarch: generic
 
 requirements:
